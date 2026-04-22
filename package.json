@@ -1,0 +1,23 @@
+{
+  "name": "playwright-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright CLI workshop — codegen, config, debugging, multi-browser",
+  "scripts": {
+    "test": "playwright test --grep-invert 'deliberately failing|wrong locator on purpose'",
+    "test:all": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "codegen": "playwright codegen",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "e2e", "workshop"],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
